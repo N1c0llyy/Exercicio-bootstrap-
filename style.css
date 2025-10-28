@@ -1,0 +1,31 @@
+body {
+  background-color: #121212;
+  color: #f1f1f1;
+  font-family:'Times New Roman', Times, serif;
+}
+
+.formulario {
+  background-color: #1e1e1e;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.form-control {
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  color: #fff;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: none;
+}
+
+.btn-primary {
+  background-color: #ff009d;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
